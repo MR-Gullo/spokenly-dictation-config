@@ -1,0 +1,35 @@
+{
+  "transcription.model": "cohere_transcribe_2_nano",
+  "transcription.language": "en",
+  "dictation_hotkey": "fn",
+  "clean_up_what_i_say": true,
+  "vocabulary_boost": "normal",
+  "replacements": [
+    {
+      "matched_phrase": "latex beamer",
+      "output": "LaTeX Beamer"
+    },
+    {
+      "matched_phrase": "spawn two sub agents",
+      "output": "spawn two subagents"
+    },
+    {
+      "matched_phrase": "sub agents in parallel",
+      "output": "subagents in parallel"
+    },
+    {
+      "matched_phrase": "Quinn model",
+      "output": "Qwen model"
+    },
+    {
+      "matched_phrase": "OpenClaude.md",
+      "output": "Open CLAUDE.md"
+    }
+  ],
+  "vocabulary": [
+    "Qwen",
+    "LaTeX",
+    "FUTO",
+    "Codex"
+  ]
+}
